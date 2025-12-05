@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 Tournament – Описание турнира</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --text-color: #e0e0e0;
+      --accent-color: #cc0000;
+      --input-bg: #2a2a2a;
+    }
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+    }
+    header, footer {
+      padding: 20px;
+      background-color: #1a1a1a;
+    }
+    .content {
+      padding: 20px;
+    }
+    .rating, .visitors {
+      margin: 10px 0;
+    }
+    @media print {
+      header, footer { display: none; }
+      .content img { filter: grayscale(100%); }
+      .review-section { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Dota 2 Tournament</h2>
+  </header>
+  
+  <div class="content">
+    <h1>Battle of Legends</h1>
+    <img src="https://avatars.mds.yandex.net/i?id=76accf4c326f825e82327c2c3cdf1361480ab06f-8258224-images-thumbs&n=13" style="max-width:100%; border-radius:8px;">
+    <p>Описание турнира. Здесь приводится подробная информация о турнире, его правилах и призах.</p>
+    <div class="rating">
+      <strong>Рейтинг турнира:</strong> ★★★★☆
+    </div>
+    <div class="visitors">
+      <strong>Количество участников:</strong> 320
+    </div>
+    <div class="review-section">
+      <h3>Отзыв</h3>
+      <p>Этот турнир стал одним из лучших событий сезона!</p>
+    </div>
+  </div>
+  
+  <footer>
+    <p>
+      Телефон: <a href="tel:+74842234567">+7 (4842) 23-45-67</a> |
+      Email: <a href="mailto:info@dota2tournament.com">info@dota2tournament.com</a>
+    </p>
+  </footer>
+</body>
+</html>

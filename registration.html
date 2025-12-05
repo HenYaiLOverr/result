@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 Tournament – Регистрация</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --text-color: #e0e0e0;
+      --accent-color: #cc0000;
+      --input-bg: #2a2a2a;
+    }
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: var(--accent-color);
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      background-color: var(--input-bg);
+      border: 1px solid #444;
+      color: var(--text-color);
+      border-radius: 4px;
+    }
+    button {
+      background-color: var(--accent-color);
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+    }
+    @media (max-width: 796px) {
+      form {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Регистрация на Турнир Dota 2</h1>
+  <form>
+    <div class="form-group">
+      <label for="email">Email*</label>
+      <input type="email" id="email" placeholder="Введите email" required>
+    </div>
+    <div class="form-group">
+      <label for="firstName">Имя*</label>
+      <input type="text" id="firstName" placeholder="Введите имя" required>
+    </div>
+    <div class="form-group">
+      <label for="lastName">Фамилия*</label>
+      <input type="text" id="lastName" placeholder="Введите фамилию" required>
+    </div>
+    <div class="form-group">
+      <label for="age">Возраст*</label>
+      <input type="number" id="age" placeholder="Введите возраст" required>
+    </div>
+    <div class="form-group">
+      <label>Пол*</label>
+      <input type="radio" name="gender" value="Мужской" required> Мужской
+      <input type="radio" name="gender" value="Женский" required> Женский
+    </div>
+    <div class="form-group">
+      <label for="role">Роль в команде*</label>
+      <select id="role" required>
+        <option value="">-- Выберите роль --</option>
+        <option value="carry">Кери</option>
+        <option value="mid">Мид</option>
+        <option value="offlane">Офлейн</option>
+        <option value="support">Сапорт</option>
+        <option value="full_support">Фул сапорт</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="password">Пароль*</label>
+      <input type="password" id="password" placeholder="Введите пароль" required>
+    </div>
+    <div class="form-group">
+      <label for="confirmPassword">Повтор пароля*</label>
+      <input type="password" id="confirmPassword" placeholder="Повторите пароль" required>
+    </div>
+    <div class="form-group">
+      <label for="upload">Загрузите ваш игровой аватар*</label>
+      <input type="file" id="upload" required>
+    </div>
+    <div class="form-group">
+      <label>
+        <input type="checkbox" required> Я согласен на обработку моих данных*
+      </label>
+    </div>
+    <div class="form-group">
+      <p><strong>Дополнительные участники (необязательно):</strong></p>
+      <label>Участник 1 - Имя</label>
+      <input type="text" placeholder="Имя">
+      <label>Участник 1 - Роль</label>
+      <select>
+        <option value="">-- Выберите роль --</option>
+        <option value="carry">Кери</option>
+        <option value="mid">Мид</option>
+        <option value="offlane">Офлейн</option>
+        <option value="support">Сапорт</option>
+        <option value="full_support">Фул сапорт</option>
+      </select>
+    </div>
+    <button type="submit">Зарегистрироваться</button>
+  </form>
+</body>
+</html>

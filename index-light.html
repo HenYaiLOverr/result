@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 Tournament – Главная (Светлая тема)</title>
+  <style>
+    :root {
+      --bg-color: #f9f9f9;
+      --text-color: #333;
+      --accent-color: #cc0000;
+      --header-bg: #ffffff;
+      --footer-bg: #ffffff;
+      --card-bg: #efefef;
+      --input-bg: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+    header, footer {
+      background-color: var(--header-bg);
+      padding: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: var(--accent-color);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: var(--text-color);
+      font-size: 16px;
+    }
+    .theme-toggle {
+      cursor: pointer;
+      padding: 5px 10px;
+      border: 1px solid var(--accent-color);
+      border-radius: 4px;
+      color: var(--accent-color);
+      margin-left: 10px;
+    }
+    .slider {
+      position: relative;
+      overflow: hidden;
+      margin: 20px;
+    }
+    .slide {
+      display: none;
+      text-align: center;
+      padding: 20px;
+    }
+    .slide.active { display: block; }
+    .slider img { max-width: 100%; height: auto; }
+    .slider-controls {
+      text-align: center;
+      margin-top: 10px;
+    }
+    .slider-controls span {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background-color: var(--accent-color);
+      border-radius: 50%;
+      margin: 0 5px;
+      cursor: pointer;
+    }
+    .section { padding: 20px; margin: 20px; border-bottom: 1px solid #ccc; }
+    .form-group { margin-bottom: 15px; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      background-color: var(--input-bg);
+      border: 1px solid #aaa;
+      color: var(--text-color);
+      border-radius: 4px;
+    }
+    button, .button {
+      background-color: var(--accent-color);
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 4px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .competitions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .competition-card {
+      background-color: var(--card-bg);
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .competition-card img {
+      max-width: 100%;
+      border-radius: 4px;
+    }
+    .reviews-slider .review {
+      padding: 10px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      margin: 10px 0;
+    }
+    .subscribe-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .subscribe-form input[type="email"] {
+      flex: 1; min-width: 200px;
+    }
+    footer a {
+      color: var(--text-color);
+      text-decoration: none;
+      margin-right: 10px;
+    }
+    @media (max-width: 796px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav { flex-direction: column; width: 100%; }
+      nav a { margin: 5px 0; }
+      .competitions-grid { grid-template-columns: 1fr; }
+      .subscribe-form { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Dota 2 Tournament</div>
+    <nav>
+      <a href="registration.html">Регистрация</a>
+      <a href="#auth">Авторизация</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="#about">О нас</a>
+      <a href="#tournaments">Турниры</a>
+      <a href="#search">Поиск</a>
+      <a href="#contacts">Контакты</a>
+      <a href="schedule.html">Расписание</a>
+      <div class="theme-toggle" onclick="window.location.href='index.html'">Темная тема</div>
+    </nav>
+  </header>
+
+  <section class="section slider">
+    <div class="slide active">
+      <img src="https://avatars.mds.yandex.net/i?id=76accf4c326f825e82327c2c3cdf1361480ab06f-8258224-images-thumbs&n=13">
+      <p>Грандиозное сражение Дотарей – рейтинг: 4.8</p>
+      <a href="competition.html" class="button">Подробнее</a>
+    </div>
+    <div class="slide">
+      <img src="https://avatars.mds.yandex.net/i?id=f821a9e5a6736b71df69d637449bffedcc551aab-10273175-images-thumbs&n=13">
+      <p>Битва за Древние – рейтинг: 4.6</p>
+      <a href="competition.html" class="button">Подробнее</a>
+    </div>
+    <div class="slider-controls">
+      <span></span>
+      <span></span>
+    </div>
+  </section>
+
+  <section id="auth" class="section">
+    <h2>Вход на сайт</h2>
+    <form>
+      <div class="form-group">
+        <input type="email" placeholder="Email" required>
+      </div>
+      <div class="form-group">
+        <input type="password" placeholder="Пароль" required>
+      </div>
+      <button type="submit">Войти</button> | <a href="#">Забыли пароль?</a>
+    </form>
+  </section>
+
+  <section id="about" class="section">
+    <h2>О нас</h2>
+    <p>Мы организуем лучшие турниры по Dota 2, где сойдутся сильнейшие команды и игроки!</p>
+    <img src="https://avatars.mds.yandex.net/i?id=f0d3e0036824daae46bb5f6318a44aa6a3017ece-4156995-images-thumbs&n=13" alt="О нас" style="max-width:100%; border-radius:8px;">
+  </section>
+
+  <section class="section">
+    <h2>Приветствие организаторов</h2>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe src="https://www.youtube.com/embed/NFEwN1N3vvA" 
+          style="position: absolute; top:0; left: 0; width: 100%; height: 100%;" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+  </iframe>
+</div>
+  </section>
+
+  <section id="tournaments" class="section">
+    <h2>Турниры</h2>
+    <div class="competitions-grid">
+      <div class="competition-card">
+        <img src="https://avatars.mds.yandex.net/i?id=76accf4c326f825e82327c2c3cdf1361480ab06f-8258224-images-thumbs&n=13">
+        <h3>Battle of Legends</h3>
+        <p>Описание турнира.</p>
+        <p>Участников: 120</p>
+        <p>Рейтинг: ★★★★☆</p>
+        <a href="competition.html" class="button">Записаться</a>
+      </div>
+      <div class="competition-card">
+        <img src="https://avatars.mds.yandex.net/i?id=f821a9e5a6736b71df69d637449bffedcc551aab-10273175-images-thumbs&n=13">
+        <h3>Ancient Showdown</h3>
+        <p>Описание турнира.</p>
+        <p>Участников: 95</p>
+        <p>Рейтинг: ★★★★★</p>
+        <a href="competition.html" class="button">Записаться</a>
+      </div>
+      <div class="competition-card">
+        <img src="https://avatars.mds.yandex.net/i?id=3f60f198e676d243176884344e6273051ad8f6f3-8474231-images-thumbs&n=13">
+        <h3>Dire vs Radiant</h3>
+        <p>Описание турнира.</p>
+        <p>Участников: 105</p>
+        <p>Рейтинг: ★★★★☆</p>
+        <a href="competition.html" class="button">Записаться</a>
+      </div>
+      <div class="competition-card">
+        <img src="https://avatars.mds.yandex.net/i?id=8333ffb47cafb2e4d5944730acc9fed1fe2e7136-4534759-images-thumbs&n=13">
+        <h3>Roshan Rush</h3>
+        <p>Описание турнира.</p>
+        <p>Участников: 80</p>
+        <p>Рейтинг: ★★★☆☆</p>
+        <a href="competition.html" class="button">Записаться</a>
+      </div>
+      <div class="competition-card">
+        <img src="https://avatars.mds.yandex.net/i?id=58cdfd538f0305174440a2fc0c80830ea2be8ea0-11459613-images-thumbs&n=13">
+        <h3>Dota Masters</h3>
+        <p>Описание турнира.</p>
+        <p>Участников: 150</p>
+        <p>Рейтинг: ★★★★★</p>
+        <a href="competition.html" class="button">Записаться</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="search" class="section">
+    <h2>Поиск турниров</h2>
+    <form>
+      <div class="form-group">
+        <input type="text" placeholder="Введите название или описание" list="suggestions" required>
+        <datalist id="suggestions">
+          <option value="Battle of Legends">
+          <option value="Ancient Showdown">
+          <option value="Dire vs Radiant">
+        </datalist>
+      </div>
+      <button type="submit">Поиск</button>
+    </form>
+  </section>
+
+  <section class="section reviews-slider">
+    <h2>Отзывы</h2>
+    <div class="review">
+      <h4>Иван</h4>
+      <img src="https://avatars.mds.yandex.net/i?id=cbe43a0a6f791494f8c1024788e6b690c3172b75-8497455-images-thumbs&n=13" style="width:50px; border-radius:50%;">
+      <p>Турнир превзошёл все ожидания!</p>
+      <small>12.06.2025</small>
+    </div>
+    <div class="review">
+      <h4>Мария</h4>
+      <img src="https://avatars.mds.yandex.net/i?id=cbe43a0a6f791494f8c1024788e6b690c3172b75-8497455-images-thumbs&n=13" style="width:50px; border-radius:50%;">
+      <p>Организация на высшем уровне.</p>
+      <small>10.06.2025</small>
+    </div>
+  </section>
+
+  <section class="section subscribe-section">
+    <h2>Подписка на новости</h2>
+    <form class="subscribe-form">
+      <input type="email" placeholder="Email" required>
+      <label><input type="checkbox" required> Согласен на обработку данных</label>
+      <button type="submit">Подписаться</button>
+    </form>
+  </section>
+
+  <footer id="contacts">
+    <p>
+      Телефон: <a href="tel:+74842234567">+7 (4842) 23-45-67</a> |
+      Email: <a href="mailto:info@dota2tournament.com">info@dota2tournament.com</a>
+    </p>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="index-light.html">Главная (светлая)</a>
+      <a href="registration.html">Регистрация</a>
+      <a href="competition.html">Турнир</a>
+      <a href="schedule.html">Расписание</a>
+      <a href="account.html">Личный кабинет</a>
+      <a href="404.html">404</a>
+    </nav>
+  </footer>
+</body>
+</html>

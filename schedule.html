@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dota 2 Tournament – Расписание турниров</title>
+  <style>
+    :root {
+      --bg-color: #121212;
+      --text-color: #e0e0e0;
+      --accent-color: #cc0000;
+      --header-bg: #1a1a1a;
+      --table-bg: #242424;
+    }
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: var(--accent-color);
+      margin-bottom: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: var(--table-bg);
+    }
+    th, td {
+      border: 1px solid #444;
+      text-align: center;
+      padding: 10px;
+      width: 60px;
+      height: 60px;
+    }
+    th { background-color: #1a1a1a; }
+    .full {
+      background-color: #800000;
+      color: #fff;
+    }
+    @media (max-width: 796px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th, td { width: auto; }
+      table { overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Расписание турниров</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Турнир \ Время</th>
+        <th>9-10</th>
+        <th>10-11</th>
+        <th>11-12</th>
+        <th>12-13</th>
+        <th>13-14</th>
+        <th>14-15</th>
+        <th>15-16</th>
+        <th>16-17</th>
+        <th>17-18</th>
+        <th>18-19</th>
+        <th>19-20</th>
+        <th>20-21</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Battle of Legends</td>
+        <td>5</td>
+        <td>3</td>
+        <td class="full">0</td>
+        <td>2</td>
+        <td>4</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>4</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Ancient Showdown</td>
+        <td>4</td>
+        <td>4</td>
+        <td>2</td>
+        <td>0</td>
+        <td class="full">0</td>
+        <td>3</td>
+        <td>4</td>
+        <td>2</td>
+        <td>4</td>
+        <td>4</td>
+        <td>5</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>Dire vs Radiant</td>
+        <td>3</td>
+        <td>5</td>
+        <td>4</td>
+        <td>3</td>
+        <td>2</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>0</td>
+        <td class="full">0</td>
+        <td>2</td>
+        <td>4</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
